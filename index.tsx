@@ -147,6 +147,7 @@ const App = () => {
                     onChange={(e) => setTutorQuery(e.target.value)}
                     placeholder="Ask anything (e.g., 'Explain the worst case')"
                     className="flex-1 px-6 py-4 rounded-2xl bg-white/10 border border-white/20 focus:outline-none focus:ring-2 focus:ring-white/50 text-white placeholder-white/50 backdrop-blur-md"
+                    onKeyDown={(e) => e.key === 'Enter' && handleAskTutor()}
                   />
                   <button 
                     onClick={handleAskTutor}
